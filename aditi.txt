@@ -1,0 +1,29 @@
+Name Aditi Sharma
+Email aditi.sharma@email.com
+Phone +91-9876543210
+
+Objective
+To obtain a challenging position as a Data Scientist where I can apply my machine learning and data analysis skills.
+
+Education
+- B.Tech in Computer Science, IIT Bombay, 2019
+
+Skills
+- Python, R, SQL
+- Machine Learning, Deep Learning
+- Data Visualization (Tableau, Power BI)
+- TensorFlow, Scikit-learn, Pandas, NumPy
+
+Experience
+Data Scientist, Infosys (2019–Present)
+- Built machine learning models to predict customer churn with 85% accuracy.
+- Worked with large datasets using SQL and Pandas.
+- Created dashboards to visualize KPI performance for clients.
+
+Certifications
+- IBM Data Science Certificate
+- Google Cloud ML Engineer
+
+Projects
+- Sentiment Analysis of Tweets using NLP
+- Customer Segmentation using K-Means Clustering
